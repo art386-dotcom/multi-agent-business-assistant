@@ -1,5 +1,6 @@
 import argparse
 import json
+import sys
 
 from .catalog import all_scenarios
 from .providers.mock import FAULTS
@@ -7,6 +8,9 @@ from .workflows.graph import execute
 
 
 def main():
+    # CLI output includes Korean text and JSON; pipes on Windows may default to a legacy code page.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
     p = argparse.ArgumentParser(description="Local-only business agent demo (no external calls)")
     p.add_argument("--scenario")
     p.add_argument("--list", action="store_true")
