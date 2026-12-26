@@ -1,0 +1,350 @@
+[
+  {
+    "id": "BUS-01",
+    "title": "예산 집행 및 비용 절감 분석",
+    "description": "부서별 예산과 집행액을 비교합니다.",
+    "roles": [
+      "Data Analyst",
+      "Finance",
+      "Audit"
+    ],
+    "kind": "budget",
+    "rows": [
+      {
+        "name": "운영",
+        "plan": 350,
+        "actual": 320
+      },
+      {
+        "name": "정비",
+        "plan": 300,
+        "actual": 310
+      },
+      {
+        "name": "교육",
+        "plan": 200,
+        "actual": 160
+      },
+      {
+        "name": "관리",
+        "plan": 150,
+        "actual": 130
+      }
+    ],
+    "evidence": [
+      {
+        "id": "BUS-01-E1",
+        "source": "예산 관리 기준",
+        "text": "예산 초과는 승인 증빙을 확인한다. 미집행액을 실제 절감액으로 단정하지 않는다."
+      },
+      {
+        "id": "BUS-01-E2",
+        "source": "합성 예산표",
+        "text": "운영 350/320, 정비 300/310, 교육 200/160, 관리 150/130 (백만원)."
+      }
+    ]
+  },
+  {
+    "id": "BUS-02",
+    "title": "내부 감사 및 증빙 점검",
+    "description": "가상 규정과 계약 자료를 비교합니다.",
+    "roles": [
+      "Research",
+      "Audit"
+    ],
+    "kind": "audit",
+    "rows": [],
+    "evidence": [
+      {
+        "id": "BUS-02-E1",
+        "source": "가상 규정 제1조",
+        "text": "계약은 승인 기록과 검수 기록이 모두 필요하다."
+      },
+      {
+        "id": "BUS-02-E2",
+        "source": "계약 A",
+        "text": "승인 기록 있음; 검수 기록 없음."
+      },
+      {
+        "id": "BUS-02-E3",
+        "source": "계약 B",
+        "text": "승인 기록 있음; 검수 기록 있음."
+      }
+    ]
+  },
+  {
+    "id": "BUS-03",
+    "title": "발전설비 운영실적 분석",
+    "description": "가상 설비 가동 시간 및 데이터 품질을 분석합니다.",
+    "roles": [
+      "Data Analyst",
+      "Planning"
+    ],
+    "kind": "operations",
+    "rows": [
+      {
+        "name": "A",
+        "plan": 720,
+        "actual": 695
+      },
+      {
+        "name": "B",
+        "plan": 720,
+        "actual": 700
+      }
+    ],
+    "evidence": [
+      {
+        "id": "BUS-03-E1",
+        "source": "합성 운전일지",
+        "text": "A호기 예정 720시간, 실제 695시간; B호기 예정 720시간, 실제 700시간."
+      },
+      {
+        "id": "BUS-03-E2",
+        "source": "운영 기준",
+        "text": "자료는 교육용이며 실제 설비 제어 또는 운전 지시를 하지 않는다."
+      }
+    ]
+  },
+  {
+    "id": "BUS-04",
+    "title": "AI 에이전트 10일 교육과정",
+    "description": "기업 직원 대상 실습과 평가 계획을 편성합니다.",
+    "roles": [
+      "Education",
+      "Planning"
+    ],
+    "kind": "education",
+    "rows": [],
+    "evidence": [
+      {
+        "id": "BUS-04-E1",
+        "source": "교육 조건",
+        "text": "10일, 일 8시간, Python 기초 보유, API 키 없이 실습."
+      },
+      {
+        "id": "BUS-04-E2",
+        "source": "평가 기준",
+        "text": "코드 실행, 오류 분석, 보안 승인, 프로젝트 발표를 평가한다."
+      }
+    ]
+  },
+  {
+    "id": "BUS-05",
+    "title": "주간 AI 기술 동향",
+    "description": "샘플 기술 브리핑을 작성합니다.",
+    "roles": [
+      "Research",
+      "Communication"
+    ],
+    "kind": "news",
+    "rows": [],
+    "evidence": [
+      {
+        "id": "BUS-05-E1",
+        "source": "가상 기술 공지 A",
+        "text": "합성 모델 A가 구조화 출력 개선을 발표했다. 날짜 2026-12-21(가상)."
+      },
+      {
+        "id": "BUS-05-E2",
+        "source": "가상 기술 공지 B",
+        "text": "합성 플랫폼 B가 도구 승인 실습 예제를 공개했다. 날짜 2026-12-22(가상)."
+      }
+    ]
+  },
+  {
+    "id": "BUS-06",
+    "title": "경영 KPI 분석",
+    "description": "목표 대비 실적을 계산합니다.",
+    "roles": [
+      "Data Analyst",
+      "Finance"
+    ],
+    "kind": "kpi",
+    "rows": [
+      {
+        "name": "교육 수료(명)",
+        "plan": 100,
+        "actual": 92
+      },
+      {
+        "name": "점검(건)",
+        "plan": 50,
+        "actual": 48
+      }
+    ],
+    "evidence": [
+      {
+        "id": "BUS-06-E1",
+        "source": "합성 KPI 표",
+        "text": "교육 수료 목표 100명, 실적 92명; 점검 목표 50건, 실적 48건."
+      },
+      {
+        "id": "BUS-06-E2",
+        "source": "KPI 기준",
+        "text": "단위가 다른 지표는 합산하지 않고 개별 달성률만 계산한다."
+      }
+    ]
+  },
+  {
+    "id": "BUS-07",
+    "title": "회의록 및 후속 업무",
+    "description": "결정과 후속 업무를 정리합니다.",
+    "roles": [
+      "Planning",
+      "Communication"
+    ],
+    "kind": "meeting",
+    "rows": [],
+    "evidence": [
+      {
+        "id": "BUS-07-E1",
+        "source": "합성 회의록",
+        "text": "교육 담당: 샘플 교안 작성 2027-01-05; 운영 담당: 환경 점검 2027-01-06; 확정하지 않은 항목: 외부 API 사용 승인."
+      }
+    ]
+  },
+  {
+    "id": "BUS-08",
+    "title": "사업계획 및 제안서",
+    "description": "가상 업무 예산과 계획을 정리합니다.",
+    "roles": [
+      "Planning",
+      "Finance"
+    ],
+    "kind": "proposal",
+    "rows": [
+      {
+        "name": "시범교육",
+        "plan": 500,
+        "actual": 450
+      }
+    ],
+    "evidence": [
+      {
+        "id": "BUS-08-E1",
+        "source": "사업 요청",
+        "text": "내부 직원 20명 대상 시범 교육, 2주. 총 예산 500만원, 추정 집행 450만원."
+      },
+      {
+        "id": "BUS-08-E2",
+        "source": "사업 조건",
+        "text": "실제 계약·결제는 하지 않는다. 검토용 초안."
+      }
+    ]
+  },
+  {
+    "id": "BUS-09",
+    "title": "경쟁사 및 시장 비교",
+    "description": "가상 제품의 기준별 기능을 비교합니다.",
+    "roles": [
+      "Research",
+      "Planning"
+    ],
+    "kind": "market",
+    "rows": [],
+    "evidence": [
+      {
+        "id": "BUS-09-E1",
+        "source": "합성 제품 A",
+        "text": "A: 로컬 실행 지원, 승인 기능 있음, 공개 가격 미확인."
+      },
+      {
+        "id": "BUS-09-E2",
+        "source": "합성 제품 B",
+        "text": "B: 클라우드 실행, 승인 기능 미확인, 공개 가격 미확인."
+      }
+    ]
+  },
+  {
+    "id": "BUS-10",
+    "title": "사내 규정 질의응답",
+    "description": "규정 조항 근거로 답변합니다.",
+    "roles": [
+      "Research",
+      "Audit"
+    ],
+    "kind": "policy",
+    "rows": [],
+    "evidence": [
+      {
+        "id": "BUS-10-E1",
+        "source": "가상 규정 제3조 v1",
+        "text": "외부 이메일은 사전 승인 필요."
+      },
+      {
+        "id": "BUS-10-E2",
+        "source": "가상 규정 제4조 v1",
+        "text": "개인정보는 승인 없는 외부 전송 금지."
+      }
+    ]
+  },
+  {
+    "id": "BUS-11",
+    "title": "고객 VOC 분석 및 대응",
+    "description": "합성 VOC를 분류하고 초안을 작성합니다.",
+    "roles": [
+      "Data Analyst",
+      "Communication"
+    ],
+    "kind": "voc",
+    "rows": [
+      {
+        "name": "접속 오류",
+        "count": 3
+      },
+      {
+        "name": "설치 문의",
+        "count": 2
+      },
+      {
+        "name": "기능 개선",
+        "count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "BUS-11-E1",
+        "source": "합성 VOC",
+        "text": "접속 오류 3건, 설치 문의 2건, 기능 개선 1건."
+      },
+      {
+        "id": "BUS-11-E2",
+        "source": "응대 기준",
+        "text": "개인정보 요구 금지, 불명확한 문제는 추가 확인."
+      }
+    ]
+  },
+  {
+    "id": "BUS-12",
+    "title": "경영진 종합 브리핑",
+    "description": "가상 운영·교육·예산 자료를 종합합니다.",
+    "roles": [
+      "Research",
+      "Data Analyst",
+      "Finance",
+      "Audit",
+      "Planning"
+    ],
+    "kind": "brief",
+    "rows": [
+      {
+        "name": "예산(백만원)",
+        "plan": 1000,
+        "actual": 920
+      }
+    ],
+    "evidence": [
+      {
+        "id": "BUS-12-E1",
+        "source": "가상 경영자료",
+        "text": "예산 목표 1000, 집행 920(백만원); 교육 수료율 92%; 운영 점검 48/50건."
+      },
+      {
+        "id": "BUS-12-E2",
+        "source": "가상 내부 규정",
+        "text": "예산 집행과 실제 절감은 구분하며 외부 전송 전 승인을 받는다."
+      }
+    ]
+  }
+]
